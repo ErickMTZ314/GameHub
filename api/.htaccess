@@ -1,0 +1,6 @@
+# URLs limpias opcionales: /api/juegos/5  ->  /api/juegos.php/5
+# (Si tu servidor no permite .htaccess, usa directamente /api/juegos.php/5: funciona igual.)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(auth|juegos|favoritos|usuarios|reportes|perfil)(/.*)?$ $1.php$2 [L,QSA]
+</IfModule>
